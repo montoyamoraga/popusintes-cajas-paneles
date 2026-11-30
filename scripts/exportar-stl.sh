@@ -40,8 +40,6 @@ mkdir -p "$directorio_stl"
 
 # nombre:directorio:archivo-fuente:llamada-al-modulo
 piezas=(
-  "ataconso_caja:ataconso:ataconso_caja.scad:ataconso_caja()"
-  "ataconso_panel:ataconso:ataconso_panel.scad:ataconso_panel()"
   "compa_caja:compa:compa_caja.scad:compa_caja()"
   "compa_panel:compa:compa_panel.scad:compa_panel()"
   "envo_caja:envo:envo_caja.scad:envo_caja()"

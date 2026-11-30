@@ -6,9 +6,6 @@ include <./constantes.scad>
 // grabado igual en cada pieza exportada
 VERSION = "v0.0.12";
 
-ATACONSO_TEXTO = "ataconso";
-ATACONSO_HP = 5;
-
 COMPA_TEXTO = "compa";
 COMPA_HP = 5;
 
@@ -70,3 +67,7 @@ SECU_HP = 10;
 // (vive en piruetasxyz/suma, igual que atenu) y se agrega plantilla/,
 // el punto de partida para el panel de un modulo en su propio
 // repositorio
+//
+// noviembre 2026, sin cambio de version: ataconso sale de este
+// repositorio, con su caja de prueba (vive en piruetasxyz/ataconso,
+// igual que atenu y suma)
